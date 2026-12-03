@@ -1,5 +1,7 @@
 # Personal Dashboard
 
+公開者 / Publisher: Yuichiro Oda
+
 > 公開候補 v0.5.1 — 公式ディレクトリ審査前 / Public candidate v0.5.1 — directory review pending.
 
 ## 日本語
@@ -22,6 +24,6 @@ Personal Dashboard is a read-only skill-based plugin for ChatGPT that summarizes
 - Worldwide availability and Japanese/English support are the approved publication goals. Regional data coverage depends on available services. Live acceptance testing and directory review of public candidate v0.5.1 are not complete.
 - The plugin is free. Host and connected-service charges and terms may apply separately.
 
-[Support draft](SUPPORT.md) · [Privacy Policy draft](PRIVACY.md) · [Terms draft](TERMS.md)
+[Support / サポート](SUPPORT.md) · [Privacy Policy / プライバシーポリシー](PRIVACY.md) · [Terms of Service / 利用規約](TERMS.md)
 
 This repository is intended for product information and support documentation only; the plugin implementation is not included.
